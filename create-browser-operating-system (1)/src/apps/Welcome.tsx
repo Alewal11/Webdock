@@ -98,7 +98,7 @@ export default function Welcome({ props }: AppProps) {
             className="flex w-full items-center gap-2.5 px-2 text-left"
             onClick={() => openApp("settings", { tab: "account" })}
           >
-            <div className="grid size-8 place-items-center rounded-full bg-[#ddd5ed] text-[12px] font-semibold text-[#7f659b]">
+            <div className="grid size-8 place-items-center rounded-full bg-[#d2ebe6] text-[12px] font-semibold text-[#0b3d3a]">
               {userName.slice(0, 1)}
             </div>
             <div className="flex-1">
@@ -128,28 +128,28 @@ export default function Welcome({ props }: AppProps) {
           <>
             <div className="mt-1">
               <h1 className="text-[39px] font-semibold leading-[1.2] tracking-[-1.9px]">
-                Welcome to <span className="text-accent">Web Dock.</span>
+                Web Dock
               </h1>
               <p className="mt-2 text-[11px] text-muted">
-                A familiar place. A little more possibility.
+                A browser desktop that ships as one HTML file.
               </p>
             </div>
             <section className="welcome-banner">
               <svg className="welcome-orbit" viewBox="0 0 260 180" fill="none">
                 <defs>
                   <linearGradient id="orb" x2="1" y2="1">
-                    <stop stopColor="#ded0f2" />
-                    <stop offset="1" stopColor="#a18bc6" />
+                    <stop stopColor="#9ed9cf" />
+                    <stop offset="1" stopColor="#1a6b63" />
                   </linearGradient>
                 </defs>
                 <circle cx="178" cy="89" r="65" fill="url(#orb)" />
-                <circle cx="178" cy="89" r="48" fill="#e8ddf3" />
+                <circle cx="178" cy="89" r="48" fill="#d7f0eb" />
                 <ellipse
                   cx="178"
                   cy="89"
                   rx="110"
                   ry="31"
-                  stroke="#947bb9"
+                  stroke="#0b3d3a"
                   strokeWidth="1.2"
                   transform="rotate(-35 178 89)"
                 />
@@ -158,37 +158,38 @@ export default function Welcome({ props }: AppProps) {
                   cy="89"
                   rx="106"
                   ry="36"
-                  stroke="#baa7d2"
+                  stroke="#4fa89c"
                   strokeWidth="1.2"
                   transform="rotate(35 178 89)"
                 />
-                <circle cx="97" cy="122" r="9" fill="#faf7ff" />
-                <circle cx="228" cy="52" r="5" fill="#947ab9" />
+                <circle cx="97" cy="122" r="9" fill="#f4fffc" />
+                <circle cx="228" cy="52" r="5" fill="#e89b1c" />
                 <path
                   d="M66 39h10m-5-5v10M230 145h10m-5-5v10"
-                  stroke="#a48bbf"
+                  stroke="#1a6b63"
                   strokeWidth="1.4"
                 />
               </svg>
               <div className="relative z-[1]">
-                <div className="mb-2 text-[9px] font-semibold tracking-[1.5px] text-[#8a769f]">
-                  YOUR DESKTOP, ANYWHERE
-                </div>
                 <h2 className="text-[25px] font-semibold leading-[1.2] tracking-[-.9px]">
-                  Everything you need.
+                  Finder, Terminal, Paint,
                   <br />
-                  Room to make it yours.
+                  and a dock — in this tab.
                 </h2>
+                <p className="mt-2 max-w-[28ch] text-[11px] text-muted">
+                  Open apps from the Dock, press Ctrl/Cmd+K for Spotlight, or
+                  start in Terminal with <code>help</code>.
+                </p>
                 <button
                   className="wd-primary mt-4"
                   onClick={() => setPanel("start")}
                 >
-                  Explore your apps <ArrowRight size={12} />
+                  Browse apps <ArrowRight size={12} />
                 </button>
               </div>
             </section>
             <div className="flex items-center justify-between">
-              <h2 className="wd-section-label">A good place to start</h2>
+              <h2 className="wd-section-label">Open these first</h2>
               <button
                 className="flex items-center gap-1 text-[10px] text-muted hover:text-accent"
                 onClick={() => setPage("apps")}
@@ -216,7 +217,7 @@ export default function Welcome({ props }: AppProps) {
               ))}
             </div>
             <div className="mb-2 flex items-center justify-between">
-              <h2 className="wd-section-label">Pick up where you left off</h2>
+              <h2 className="wd-section-label">Recent files on this device</h2>
               <Clock3 size={12} className="text-muted" />
             </div>
             <div>
@@ -244,23 +245,23 @@ export default function Welcome({ props }: AppProps) {
             </div>
             <div className="mt-4 flex items-center justify-between text-[9px] text-muted">
               <span className="flex items-center gap-1.5">
-                <LockKeyhole size={10} /> Your space. Saved on this device.
+                <LockKeyhole size={10} /> Workspace saved in this browser only.
               </span>
               <button
                 className="flex items-center gap-1.5 hover:text-accent"
                 onClick={() => setPanel("spotlight")}
               >
                 <Command size={10} />
-                <kbd className="rounded border border-line px-1">K</kbd> to find
-                anything
+                <kbd className="rounded border border-line px-1">K</kbd> Spotlight
               </button>
             </div>
           </>
         ) : page === "google" ? (
           <>
-            <h1 className="wd-heading mt-2">Google, inside Web Dock.</h1>
+            <h1 className="wd-heading mt-2">Google apps</h1>
             <p className="mb-7 mt-2 text-[11px] text-muted">
-              Google apps open inside Web Dock windows by default. You will only be prompted if you choose to pop out an external window.
+              These open in Web Dock windows. Pop out only if a site needs its
+              own browser window for sign-in.
             </p>
             <div className="grid grid-cols-3 gap-5">
               {GOOGLE_APPS.map((g) => (

@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>What AI slop looks like on a website — Web Dock notes</title>
+    <meta
+      name="description"
+      content="Notes from redesigning Web Dock: the eight AI-slop tells, why they cluster, and the concrete decisions we made instead of purple defaults."
+    />
+    <meta name="theme-color" content="#0b3d3a" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230b3d3a'/%3E%3Cpath d='M14 18v28h12V28h12v18h12V18' fill='none' stroke='%2378d6c8' stroke-width='5' stroke-linejoin='round'/%3E%3Cpath d='M22 18h20' stroke='%23f0b429' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Web Dock home">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path
+            d="M5 8v16h8V13h6v11h8V8"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3.2"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          />
+          <path
+            d="M11 8h10"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3.2"
+            stroke-linecap="round"
+          />
+        </svg>
+        <span>Web Dock</span>
+      </a>
+      <nav class="nav">
+        <a href="ai-slop.html" aria-current="page">On AI slop</a>
+        <a href="../create-browser-operating-system%20(1)/index.html">Open the desktop</a>
+      </nav>
+    </header>
+
+    <header class="article-hero">
+      <p class="brand-lockup">Web Dock</p>
+      <h1>What “AI slop” looks like on a website — and how we got it off ours.</h1>
+      <p class="meta">Research notes · Dec 2026 · for the Web Dock redesign</p>
+    </header>
+
+    <article id="main" class="article">
+      <p>
+        Merriam-Webster made <em>slop</em> its 2025 word of the year: digital
+        content of low quality, usually produced in quantity by AI. On the open
+        web the slang narrows. AI slop in web design is not “broken.” It is
+        competent and forgettable — a page that could belong to any product
+        because nothing on it was decided before the model filled the gaps.
+      </p>
+      <p>
+        Web Dock’s Welcome screen and early chrome leaned into that default:
+        violet accents, soft purple panels, tracked-out eyebrows, and lines like
+        “Everything you need.” This pass documents the tells we used as a
+        checklist, then lists the decisions that replaced them.
+      </p>
+
+      <h2>Why generated sites converge</h2>
+      <p>Three forces push the same way:</p>
+      <ul>
+        <li>
+          <strong>Averaging.</strong> Vague prompts get the most common look in
+          the training distribution — purple-indigo, Inter, centered heroes.
+        </li>
+        <li>
+          <strong>Shared kits.</strong> Builders and agent scaffolds reuse the
+          same card grids, badge pills, and section order.
+        </li>
+        <li>
+          <strong>Missing brand decisions.</strong> If nobody picks a name,
+          palette, type pair, and one concrete claim before generation, the tool
+          invents the rest. Invented stats and interchangeable copy follow.
+        </li>
+      </ul>
+      <p>
+        Banning purple alone does not fix it. Remove one default and the next
+        probable default takes its place. The durable fix is upstream: write
+        hex values, font names, radii, and forbidden patterns into a file the
+        next edit has to read.
+      </p>
+
+      <h2>Eight tells we checked against</h2>
+      <p>
+        Drawn from recent design write-ups (including Monstric’s 2026 summary and
+        “make it look less AI” guides) and from what we saw in our own UI:
+      </p>
+      <ol class="tell-list">
+        <li>
+          <b>01</b>
+          <span
+            ><strong>Purple / indigo as the identity.</strong> Gradients on the
+            hero, button, or headline when the product has no reason for that
+            hue.</span
+          >
+        </li>
+        <li>
+          <b>02</b>
+          <span
+            ><strong>One safe font for everything.</strong> Often Inter. Fine
+            typeface; as a sole choice it reads as “no choice.”</span
+          >
+        </li>
+        <li>
+          <b>03</b>
+          <span
+            ><strong>Pill badge + centered hero.</strong> “New”, “AI-powered”,
+            or a vague eyebrow above a big middle-aligned pitch.</span
+          >
+        </li>
+        <li>
+          <b>04</b>
+          <span
+            ><strong>Three identical feature cards.</strong> Icon tile, bold
+            title, two grey lines — swappable between any two businesses.</span
+          >
+        </li>
+        <li>
+          <b>05</b>
+          <span
+            ><strong>Unearned stats.</strong> “500+ users · 99.9% uptime · 4.9★”
+            with no source. Trust problem, not just a style problem.</span
+          >
+        </li>
+        <li>
+          <b>06</b>
+          <span
+            ><strong>Glow, glass, permanent dark-tech.</strong> Frosted cards and
+            colored shadows that say “SaaS landing” whether or not that fits.</span
+          >
+        </li>
+        <li>
+          <b>07</b>
+          <span
+            ><strong>Weightless copy.</strong> “Elevate”, “seamless”,
+            “all-in-one.” If a competitor’s name fits unchanged, rewrite.</span
+          >
+        </li>
+        <li>
+          <b>08</b>
+          <span
+            ><strong>No brand spine.</strong> Letter-in-a-square logo, default
+            favicon, inherited colors. This is usually the root of the other
+            seven.</span
+          >
+        </li>
+      </ol>
+      <p>
+        One developer, Adrian Krebs, scored 1,590 Show HN pages against sixteen
+        similar CSS/structure patterns (April 2026). About 22% triggered four or
+        more. Treat that as a careful sample of developer project pages, not a
+        law of the whole web — but the overlap with the list above is hard to
+        miss.
+      </p>
+
+      <h2>What we changed on Web Dock</h2>
+      <h3>Site</h3>
+      <ul>
+        <li>
+          Palette locked to harbor teal (<code>#0b3d3a</code> /
+          <code>#1a6b63</code>), cool paper, and a buoy amber used sparingly —
+          not violet.
+        </li>
+        <li>
+          Type pair: <strong>Syne</strong> for display, <strong>Figtree</strong>
+          for body. Neither is Inter.
+        </li>
+        <li>
+          Hero is brand-first: the name is the largest signal, then one concrete
+          sentence about the one-file desktop, then one primary action.
+        </li>
+        <li>
+          Proof sits as facts (one file, local workspace, real shortcuts) —
+          not a three-card “features” grid with emoji.
+        </li>
+        <li>
+          No gradient text, no “✨ New” pill, no invented metrics.
+        </li>
+      </ul>
+      <h3>In-app Welcome</h3>
+      <ul>
+        <li>Default accent moved from <code>#7860d7</code> to harbor teal.</li>
+        <li>
+          Banner and orbit illustration retinted; ALL-CAPS eyebrow removed.
+        </li>
+        <li>
+          Copy names the product: open one HTML file, get a desktop with Finder,
+          Terminal, and a dock — not “room to make it yours.”
+        </li>
+      </ul>
+
+      <h2>A short self-check</h2>
+      <ul>
+        <li>How many of the eight tells are still on the first screen?</li>
+        <li>Cover the logo — can a stranger still tell what this is?</li>
+        <li>Could a competitor paste their name into the headline unchanged?</li>
+        <li>Did a human pick the colors and fonts, or did the tool?</li>
+      </ul>
+
+      <div class="sources">
+        <h2>Sources</h2>
+        <ul>
+          <li>
+            Engadget / Merriam-Webster on “slop” as 2025 word of the year —
+            <a href="https://www.engadget.com/ai/slop-is-merriam-websters-word-of-the-year-181903322.html"
+              >engadget.com</a
+            >
+          </li>
+          <li>
+            Wikipedia,
+            <a href="https://en.wikipedia.org/wiki/AI_slop">AI slop</a>
+          </li>
+          <li>
+            Stan Vojtko, “What Is AI Slop in Web Design?” (Nov 2026) —
+            <a href="https://monstric.com/blog/what-is-ai-slop-in-web-design"
+              >monstric.com</a
+            >
+          </li>
+          <li>
+            “Make your website look less AI” (Oct 2026) —
+            <a href="https://dropthehassle.com/guides/make-website-look-less-ai"
+              >dropthehassle.com</a
+            >
+          </li>
+          <li>
+            Adrian Krebs, Show HN AI design pattern scoring (Apr 2026) —
+            <a href="https://adriankrebs.ch/blog/design-slop/"
+              >adriankrebs.ch</a
+            >
+          </li>
+        </ul>
+      </div>
+    </article>
+
+    <footer class="site-foot">
+      <span>Web Dock</span>
+      <a href="index.html">Home</a>
+      <a href="https://github.com/Alewal11/Webdock">GitHub</a>
+    </footer>
+  </body>
+</html>

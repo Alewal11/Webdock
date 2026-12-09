@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Web Dock — a desktop that ships as one HTML file</title>
+    <meta
+      name="description"
+      content="Web Dock is a browser desktop that opens from a single HTML file. No install, no server, your files stay in the tab."
+    />
+    <meta name="theme-color" content="#0b3d3a" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230b3d3a'/%3E%3Cpath d='M14 18v28h12V28h12v18h12V18' fill='none' stroke='%2378d6c8' stroke-width='5' stroke-linejoin='round'/%3E%3Cpath d='M22 18h20' stroke='%23f0b429' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Web Dock home">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path
+            d="M5 8v16h8V13h6v11h8V8"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3.2"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          />
+          <path
+            d="M11 8h10"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3.2"
+            stroke-linecap="round"
+          />
+        </svg>
+        <span>Web Dock</span>
+      </a>
+      <nav class="nav">
+        <a href="ai-slop.html">On AI slop</a>
+        <a href="../create-browser-operating-system%20(1)/index.html">Open the desktop</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-label="Web Dock">
+        <div class="hero-copy">
+          <p class="brand-lockup">Web Dock</p>
+          <h1>A desktop that opens from one HTML file.</h1>
+          <p class="lede">
+            Finder, Terminal, Paint, a dock, wallpapers, and a virtual drive —
+            all in the tab. Download nothing. Your workspace stays on this
+            device.
+          </p>
+          <div class="cta-row">
+            <a class="btn-primary" href="../create-browser-operating-system%20(1)/index.html"
+              >Open Web Dock</a
+            >
+            <a class="btn-ghost" href="ai-slop.html">How we killed the AI look</a>
+          </div>
+        </div>
+        <div class="hero-stage" aria-hidden="true">
+          <div class="desk">
+            <div class="menubar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="menu-label">Web Dock</span>
+            </div>
+            <div class="desk-body">
+              <div class="win">
+                <div class="win-bar">Welcome</div>
+                <div class="win-pane">
+                  <strong>Good afternoon.</strong>
+                  <span>Terminal · Finder · Spotlight ready</span>
+                </div>
+              </div>
+              <div class="win win-b">
+                <div class="win-bar">Terminal</div>
+                <div class="win-pane mono">
+                  <span>$ ls ~/Documents</span>
+                  <span>Welcome to Web Dock.md</span>
+                </div>
+              </div>
+            </div>
+            <div class="dock">
+              <i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="strip">
+        <div>
+          <h2>What you actually get</h2>
+          <p>
+            Not “an all-in-one productivity suite.” A macOS- or Windows-style
+            shell in the browser, shipped as a standalone document you can host
+            anywhere or open from disk.
+          </p>
+        </div>
+        <ul class="facts">
+          <li>
+            <strong>One file</strong>
+            <span>CSS, JS, icons, and wallpaper inlined. Upload <code>index.html</code> and you’re live.</span>
+          </li>
+          <li>
+            <strong>Local workspace</strong>
+            <span>Files live at <code>/Users/webdock</code> in this browser’s storage — not on our servers.</span>
+          </li>
+          <li>
+            <strong>Real shortcuts</strong>
+            <span>Spotlight with Ctrl/Cmd+K. Mission Control with F3. Terminal with Ctrl+Alt+T.</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="essay-tease">
+        <div>
+          <h2>We researched the AI-slop look — then tore it out of this site.</h2>
+          <p>
+            Purple gradients, Inter-for-everything, three identical feature cards,
+            and copy that could sell anything. Those tells are now documented,
+            and this page was rebuilt against them.
+          </p>
+          <a class="text-link" href="ai-slop.html">Read the notes →</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <span>Web Dock</span>
+      <a href="https://github.com/Alewal11/Webdock">GitHub</a>
+      <a href="ai-slop.html">AI slop notes</a>
+    </footer>
+  </body>
+</html>

@@ -39,7 +39,7 @@ export const APP_LIST: AppMeta[] = [
     id: "welcome",
     name: "Web Dock",
     icon: AppWindow,
-    gradient: "from-violet-400 to-indigo-600",
+    gradient: "from-teal-400 to-emerald-800",
     w: 900,
     h: 590,
     minW: 500,

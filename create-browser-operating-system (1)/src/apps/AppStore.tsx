@@ -90,7 +90,7 @@ export default function AppStore({ winId }: AppProps) {
   const [newName, setNewName] = useState("");
   const [newUrl, setNewUrl] = useState("https://");
   const [newDesc, setNewDesc] = useState("");
-  const [newColor, setNewColor] = useState("#7860d7");
+  const [newColor, setNewColor] = useState("#1a6b63");
 
   const q = query.trim().toLowerCase();
 

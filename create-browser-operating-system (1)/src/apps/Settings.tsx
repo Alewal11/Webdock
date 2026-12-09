@@ -40,14 +40,14 @@ import Wallpaper from "../components/Wallpaper";
 import { DockMark } from "../os/icons";
 import { sfx } from "../os/sound";
 const ACCENTS = [
-  "#7860d7",
+  "#1a6b63",
+  "#0b3d3a",
   "#5389cb",
-  "#57998f",
   "#76a06d",
   "#d2a158",
   "#ce805f",
   "#c16d8d",
-  "#a17ab4",
+  "#7860d7",
 ];
 const TABS = [
   { id: "personalization", name: "Wallpaper", icon: Image },

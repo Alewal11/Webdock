@@ -272,8 +272,8 @@ export default memo(function Window({ win }: { win: WinState }) {
           {layout === "mac" && (
             <div className="ml-auto flex items-center gap-2">
               {win.appId === "welcome" && (
-                <span className="hidden text-[9px] tracking-widest text-muted/65 sm:inline">
-                  YOUR DESKTOP, ANYWHERE
+                <span className="hidden text-[9px] text-muted/65 sm:inline">
+                  One HTML file
                 </span>
               )}
               <button

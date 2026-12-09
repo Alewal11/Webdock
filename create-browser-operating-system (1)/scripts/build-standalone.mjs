@@ -8,7 +8,7 @@ const target = path.join(root, "index.html");
 const previous = readFileSync(target, "utf8");
 // Develop with React, ship a dependency-free document. No build step is needed to use it.
 const entry = `<!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#36233f"><meta name="description" content="Web Dock. Your desktop, anywhere. A standalone browser operating system."><title>Web Dock - Your desktop, anywhere</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23745be5'/%3E%3Cpath d='M16 22v18h10V29h12v11h10V22' fill='none' stroke='white' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E"></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>`;
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#0b3d3a"><meta name="description" content="Web Dock — a desktop that opens from one HTML file."><title>Web Dock</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230b3d3a'/%3E%3Cpath d='M14 18v28h12V28h12v18h12V18' fill='none' stroke='%2378d6c8' stroke-width='5' stroke-linejoin='round'/%3E%3Cpath d='M22 18h20' stroke='%23f0b429' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E"></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>`;
 try {
   writeFileSync(target, entry);
   execSync("npm run build", { cwd: root, stdio: "inherit" });

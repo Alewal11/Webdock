@@ -44,7 +44,7 @@ export function BootScreen() {
           WEB DOCK
         </div>
         <div className="h-1 w-56 overflow-hidden rounded-full bg-white/15">
-          <div className="animate-boot h-full rounded-full bg-gradient-to-r from-sky-400 to-indigo-400" />
+          <div className="animate-boot h-full rounded-full bg-gradient-to-r from-teal-400 to-emerald-700" />
         </div>
       </div>
       <div className="absolute bottom-10 text-xs tracking-wide text-white/40">
@@ -122,7 +122,7 @@ export function LockScreen() {
       ) : (
         <div className="animate-rise absolute inset-0 grid place-items-center">
           <div className="flex flex-col items-center gap-4">
-            <div className="grid size-28 place-items-center rounded-full bg-gradient-to-br from-sky-400 to-violet-500 text-5xl font-light shadow-2xl ring-4 ring-white/20">
+            <div className="grid size-28 place-items-center rounded-full bg-gradient-to-br from-teal-500 to-emerald-900 text-5xl font-light shadow-2xl ring-4 ring-white/20">
               {userName.charAt(0).toUpperCase()}
             </div>
             <div className="text-2xl font-medium">{userName}</div>

@@ -52,7 +52,7 @@ export function isWindowInOSTaskbar(winId: string): boolean {
 }
 
 const APP_COLORS: Record<string, [string, string, string]> = {
-  welcome: ["#8b5cf6", "#4f46e5", "WD"],
+  welcome: ["#2dd4bf", "#0b3d3a", "WD"],
   files: ["#38bdf8", "#2563eb", "Fn"],
   browser: ["#38bdf8", "#1d4ed8", "Ch"],
   appstore: ["#38bdf8", "#4f46e5", "AS"],
@@ -84,7 +84,7 @@ export function renderAppIconDataURL(
   const g = c.getContext("2d");
   if (!g) return "";
 
-  const preset = APP_COLORS[appId] || ["#7860d7", "#4f46e5", "WD"];
+  const preset = APP_COLORS[appId] || ["#1a6b63", "#0b3d3a", "WD"];
   const c1 = customColor || preset[0];
   const c2 = customColor || preset[1];
   const label =
@@ -139,7 +139,7 @@ export function renderAppIconDataURL(
 }
 
 export function renderAppIconSVG(appId: string, customTitle?: string): string {
-  const preset = APP_COLORS[appId] || ["#7860d7", "#4f46e5", "WD"];
+  const preset = APP_COLORS[appId] || ["#1a6b63", "#0b3d3a", "WD"];
   const label =
     appId === "webapp" && customTitle
       ? customTitle.slice(0, 2).toUpperCase()
@@ -246,7 +246,7 @@ function copyStylesToWindow(sourceDoc: Document, targetDoc: Document) {
     sourceDoc.documentElement.dataset.layout || "mac";
   targetDoc.documentElement.style.setProperty(
     "--accent",
-    sourceDoc.documentElement.style.getPropertyValue("--accent") || "#7860d7",
+    sourceDoc.documentElement.style.getPropertyValue("--accent") || "#1a6b63",
   );
   targetDoc.documentElement.style.setProperty(
     "--accent-fg",

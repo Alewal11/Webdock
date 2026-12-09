@@ -65,17 +65,18 @@ const file = (content: string): FSFile => ({
 
 const WELCOME = `# Welcome to Web Dock
 
-Your desktop, anywhere. Everything here runs in one HTML file.
+A desktop that opens from one HTML file. Finder, Terminal, Paint, wallpapers,
+and a virtual drive at \`/Users/webdock\` all live in this browser tab.
 
-## Make yourself at home
-- Open Launchpad in the Dock to explore native, ArtCraft, and Google apps.
-- Press **Ctrl+K** or **Cmd+K** for Spotlight. Use **Alt+Space** as an alternative.
-- Press **F3** or **Ctrl+Up** for Mission Control.
-- Right-click the desktop to change the wallpaper or add widgets.
-- Switch between macOS and Windows layouts in Control Center.
+## Start here
+- Use the Dock or Launchpad for native apps, ArtCraft, and Google shortcuts.
+- **Ctrl+K** / **Cmd+K** (or **Alt+Space**) opens Spotlight.
+- **F3** or **Ctrl+Up** opens Mission Control.
+- Right-click the desktop for wallpapers and widgets.
+- Control Center switches macOS and Windows layouts.
 
-## A real little command line
-Open Terminal and type help. Try these commands:
+## Terminal
+Open Terminal and type \`help\`. Examples:
 
 \`\`\`sh
 ls -la
@@ -86,19 +87,19 @@ nano Documents/notes.txt
 wallpaper live aurora
 \`\`\`
 
-The shell supports pipes, redirects, aliases, variables, scripts, history, and tabs.
-Nano uses Ctrl+O to save and Ctrl+X to exit. It is a browser shell, not a host OS shell.
+Pipes, redirects, aliases, variables, scripts, history, and tabs work here.
+Nano: Ctrl+O saves, Ctrl+X exits. This is a browser shell, not your host OS.
 
-## Your files stay yours
-Files, settings, notes, widgets, shell history, and bookmarks are saved in this browser.
-Storage quotas vary (usually a few MB). Clearing site data removes your workspace.
-Export a backup from System Settings before clearing storage.
+## Storage
+Files, settings, notes, widgets, shell history, and bookmarks stay in this
+browser origin (usually a few MB). Clearing site data wipes the workspace.
+Export a backup from System Settings first.
 
-## A few browser realities
-ArtCraft apps need their online host or your own deployment. Web Dock does not bundle
-17 WebAssembly binaries. Google apps open separately to support sign-in securely.
-Some sites block embedding. Network commands are subject to CORS. Battery and memory
-telemetry are shown only when your browser exposes them.
+## Browser limits
+ArtCraft needs its host or your own deploy URL — Web Dock does not embed the
+WebAssembly builds. Google apps may need a separate window for sign-in.
+CORS applies to network tools. Battery and memory stats appear only when the
+browser exposes them.
 `;
 
 const SAMPLE_HTML = `<!doctype html>
@@ -108,11 +109,11 @@ const SAMPLE_HTML = `<!doctype html>
 <title>Hello from Web Dock</title>
 <style>
   body { font-family: system-ui, sans-serif; margin: 0; min-height: 100vh; display: grid; place-items: center;
-         background: linear-gradient(135deg, #0ea5e9, #6366f1 60%, #a855f7); color: white; text-align: center; }
-  .card { background: rgba(255,255,255,.14); backdrop-filter: blur(12px); padding: 40px 56px; border-radius: 24px;
-          box-shadow: 0 20px 60px rgba(0,0,0,.25); }
-  h1 { margin: 0 0 8px; font-size: 40px; }
-  button { margin-top: 16px; padding: 10px 20px; border: 0; border-radius: 999px; font-size: 15px; cursor: pointer; }
+         background: linear-gradient(160deg, #0b3d3a, #1a6b63 55%, #78d6c8); color: white; text-align: left; padding: 24px; }
+  .card { background: #0b3d3acc; padding: 36px 44px; border-radius: 14px; border: 1px solid #ffffff33;
+          box-shadow: 0 16px 40px rgba(0,0,0,.28); max-width: 28rem; }
+  h1 { margin: 0 0 8px; font-size: 34px; letter-spacing: -0.03em; }
+  button { margin-top: 16px; padding: 10px 18px; border: 0; border-radius: 6px; font-size: 15px; cursor: pointer; background: #e89b1c; color: #111; font-weight: 600; }
 </style>
 </head>
 <body>
